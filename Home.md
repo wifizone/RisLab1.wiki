@@ -1,0 +1,1 @@
+Welcome to the RisLab1 wiki! The application reads denormalized strings from csv file on client, it then sends the string using asymmetric and symmetric encryption to the server.The message can be sent in two ways (MSMQ, sockets). Once it has been received the server adds entries from denormalized string to normalized DB.
